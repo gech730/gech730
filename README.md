@@ -9,7 +9,7 @@
 
 <br/>
 
-<a href="https://getacher-kifilie-portfolio-v2.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href=https://getacher-kifilie.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Live-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/getacher-kifilie-2a33a9362/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:getacherkifilie23@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://t.me/G_eche"><img src="https://img.shields.io/badge/Telegram-Chat-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
