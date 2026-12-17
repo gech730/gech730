@@ -47,7 +47,7 @@ I am a Computer Science student at Bahir Dar University who builds software for 
 | **Electronics Inventory System** | Products, stock, sales and business operations in one place | Full-stack, database-backed |
 | **Mini Task API** | REST API with database integration, containerization and CI/CD | Node.js · PostgreSQL · Docker |
 
-> More projects, live demos and case studies are on my **[portfolio](https://getacher-kifilie-portfolio-v2.vercel.app/)**.
+> More projects, live demos and case studies are on my **[portfolio](https://getacher-kifilie.vercel.app/)**.
 
 ---
 
